@@ -1,0 +1,9 @@
+{
+  "team": "nix-starter",
+  "members": [
+    { "name": "Ada", "role": "backend", "languages": ["rust", "go"], "active": true },
+    { "name": "Linus", "role": "kernel", "languages": ["c"], "active": true },
+    { "name": "Grace", "role": "compilers", "languages": ["cobol", "fortran"], "active": false },
+    { "name": "Margaret", "role": "backend", "languages": ["python", "go"], "active": true }
+  ]
+}
